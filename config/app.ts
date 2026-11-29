@@ -65,4 +65,13 @@ export const http = defineConfig({
      */
     sameSite: 'lax',
   },
+
+  /**
+   * Enable the tree-based route matcher to improve routing
+   * performance, especially in applications with a large
+   * number of routes, while preserving route precedence.
+   */
+  router: {
+    matcher: 'tree',
+  },
 })
