@@ -87,7 +87,7 @@ node ace queue:work --queue=default
 The server registers the schedule at startup. The worker must remain running to
 process scheduled readings and refresh requests.
 
-## API and job monitoring
+## Battery API
 
 With the default local configuration:
 
@@ -106,9 +106,7 @@ distinguish a recent reading from an older value preserved after a failure.
 `POST /api/battery/refresh` queues a reading. The result becomes available through
 the `GET` endpoint once the job has finished.
 
-The dashboard at `/queue-dashboard` displays job statuses and lets you retry
-failed jobs or delete them. The API and dashboard routes do not have
-authentication in this project; restrict access to the intended network or users.
+The API routes are unauthenticated. Restrict access to the intended network or users.
 
 ## Useful commands
 
@@ -136,7 +134,7 @@ Details about the sign-in flow and migration from older jobs are available in th
 | `app/services/mylight_screen.ts` | Screen recognition and percentage extraction. |
 | `app/jobs/refresh_battery.ts` | Refreshing and storing the reading. |
 | `start/scheduler.ts` | Scheduling a reading every five minutes. |
-| `start/routes.ts` | Battery API and dashboard routes. |
+| `start/routes.ts` | Battery API routes. |
 | `commands/` | Manual Ace commands. |
 | `tests/` | Parser and service tests using ADB and Redis mocks. |
 
