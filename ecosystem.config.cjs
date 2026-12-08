@@ -6,7 +6,7 @@ module.exports = {
     {
       name: 'api',
       exec_mode: 'cluster',
-      instances: '2',
+      instances: '1',
       autorestart: true,
       watch: false,
       cwd: root,
@@ -16,7 +16,7 @@ module.exports = {
     {
       name: 'worker',
       exec_mode: 'cluster',
-      instances: '2',
+      instances: '1',
       autorestart: true,
       watch: false,
       cwd: root,

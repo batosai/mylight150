@@ -39,7 +39,7 @@
     "@adonisjs/eslint-config": "^3.1.0",
     "@adonisjs/prettier-config": "^1.5.0",
     "@adonisjs/tsconfig": "^2.0.0",
-    "@catapultjs/deploy": "^0.17.0",
+    "@catapultjs/adonisjs": "^0.4.0",
     "@poppinss/ts-exec": "^1.5.2",
     "@types/node": "^26.6.11",
     "concurrently": "^10.1.0",
@@ -73,5 +73,8 @@
   "prettier": "@adonisjs/prettier-config",
   "volta": {
     "node": "24.21.0"
+  },
+  "allowScripts": {
+    "@swc/core@1.16.13": true
   }
 }

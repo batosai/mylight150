@@ -30,4 +30,7 @@ export default await Env.create(new URL('../', import.meta.url), {
 
   MYLIGHT_EMAIL: Env.schema.string.optional({ format: 'email' }),
   MYLIGHT_PASSWORD: Env.schema.secret.optional(),
+
+  SSH: Env.schema.string.optional(),
+  DEPLOY_PATH: Env.schema.string.optional(),
 })
